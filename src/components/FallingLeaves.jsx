@@ -90,6 +90,6 @@ function createLeaf(textures) {
       Math.random() * 0.06, // y axis (main)
       Math.random() * 0.02  // z axis
     ),
-    fallSpeed: 0.6 + Math.random()
+    fallSpeed: 0.3+ Math.random()
   }
 }
