@@ -1,5 +1,70 @@
 html, body, #root {
   height: 100%;
   margin: 0;
+  overflow: hidden;
+  -webkit-tap-highlight-color: transparent;
 }
 * { box-sizing: border-box; }
+
+.dwfl-score-card {
+  position: fixed;
+  top: 10px;
+  left: 10px;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: white;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 16px;
+  z-index: 1000;
+  user-select: none;
+}
+
+.dwfl-title-card {
+  position: fixed;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: rgba(0, 0, 0, 0.6);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 20px;
+  font-weight: bold;
+  z-index: 1000;
+  white-space: nowrap;
+  user-select: none;
+  pointer-events: none;
+}
+
+.dwfl-source-card {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: white;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 14px;
+  z-index: 1000;
+  user-select: none;
+}
+
+@media (max-width: 767px) {
+  .dwfl-score-card {
+    top: calc(10px + env(safe-area-inset-top));
+    left: 10px;
+    font-size: 14px;
+  }
+  .dwfl-source-card {
+    top: calc(10px + env(safe-area-inset-top));
+    bottom: auto;
+    right: 10px;
+    font-size: 12px;
+    text-align: right;
+  }
+  .dwfl-title-card {
+    bottom: calc(12px + env(safe-area-inset-bottom));
+    font-size: clamp(14px, 4.3vw, 19px);
+    max-width: calc(100vw - 24px);
+  }
+}

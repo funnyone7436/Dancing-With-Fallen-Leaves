@@ -34,7 +34,7 @@ export default function App() {
   }, [motionValue])
 
   return (
-    <>
+    <div style={{ width: '100vw', height: '100dvh', minHeight: '100%', position: 'relative', touchAction: 'none' }}>
       {/* UI for Score, Title, etc. */}
       <AppUI motionValue={motionValue} />
 
@@ -78,6 +78,6 @@ export default function App() {
           <RandomLeavesField center={[0, 200, 0]} radius={60} count={320} scale={10} />
         </Suspense>
       </Canvas>
-    </>
+    </div>
   )
 }

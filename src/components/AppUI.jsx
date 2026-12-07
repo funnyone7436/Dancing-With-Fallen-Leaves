@@ -92,52 +92,19 @@ export default function AppUI({ motionValue }) {
   return (
     <>
       {/* Top-left: Score */}
-      <div style={{
-        position: 'absolute',
-        top: 10,
-        left: 10,
-        backgroundColor: 'rgba(0,0,0,0.6)',
-        color: 'white',
-        padding: '8px',
-        borderRadius: '8px',
-        fontSize: `${dynamicFontSize}px`, 
-        transition: 'font-size 0.1s ease-out', 
-        zIndex: 1000
-      }}>
+      <div className="dwfl-score-card">
         <div>Score: {score}</div>
       </div>
 
       {/* Bottom-center: Title */}
-      <div style={{
-          position: 'absolute',
-          bottom: 10,
-          left: '50%',
-          transform: 'translateX(-50%)',
-          backgroundColor: 'rgba(0,0,0,0.6)',
-          color: 'white',
-          padding: '6px 10px',
-          borderRadius: '8px',
-          fontSize: '20px',
-          fontWeight: 'bold',
-          zIndex: 1000
-      }}>
+      <div className="dwfl-title-card">
         Dancing with Fallen Leaves
       </div>
 
       {/* Bottom-right: Tagline + code link */}
-      <div style={{
-        position: 'absolute',
-        bottom: 10,
-        right: 10,
-        backgroundColor: 'rgba(0,0,0,0.6)',
-        color: 'white',
-        padding: '6px 10px',
-        borderRadius: '8px',
-        fontSize: '14px',
-        zIndex: 1000
-      }}>
+      <div className="dwfl-source-card">
         <div>🔐 No worries, just fun!</div>
-        <a href="https://github.com/funnyone7436/Dancing-With-Fallen-Leaves" target="_blank" style={{ color: '#61dafb' }}>🔍 View the full source on GitHub</a>
+        <a href="https://github.com/funnyone7436/Dancing-With-Fallen-Leaves" target="_blank" rel="noreferrer" style={{ color: '#61dafb' }}>🔍 View full source</a>
       </div>
     </>
   )
